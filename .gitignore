@@ -1,0 +1,11 @@
+# Compiled EA files must be generated from reviewed source, never committed as release evidence.
+*.ex4
+*.ex5
+*.set
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+dist/

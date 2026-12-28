@@ -31,6 +31,12 @@
 //+------------------------------------------------------------------+
 int OnInit()
   {
+   // Require explicit Telegram operator configuration before any timer starts.
+   if(StringLen(InpToken)==0 || StringLen(InpUserNameFilter)==0 || ChatID==0)
+     {
+      Print("TST: configure a dedicated token and explicit Telegram operator allowlist and chat ID.");
+      return(INIT_PARAMETERS_INCORRECT);
+     }
 //Verify license
 //if ( !CheckLicense()){
 //return false;

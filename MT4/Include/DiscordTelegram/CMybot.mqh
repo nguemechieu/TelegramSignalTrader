@@ -806,12 +806,12 @@ int MagicNumber = 123;
 
 //  Input parameters                                               |
 input ENUM_UPDATE_MODE  InpUpdateMode = UPDATE_NORMAL; //Update Mode
-input string            InpToken = "2032573404:AAGnxJpNMJBKqLzvE5q4kGt1cCGF632bP7A"; //Token
-input long ChatID = -1001648392740; //CHAT OR GROUP ID
+input string            InpToken = ""; //Token
+input long ChatID = 0; //CHAT OR GROUP ID
 
-input string CHANNEL_NAME = "tradeexpert_infos";
+input string CHANNEL_NAME = "";
 long TELEGRAM_GROUP_CHAT_ID = ChatID;
-string            InpUserNameFilter = ""; //Whitelist Usernames
+input string            InpUserNameFilter = ""; //Whitelist Usernames
 input   string            InpTemplates = "ADX,RSI, ADX,Momentum"; //Templates for screenshot
 
 //I need an expert to develop a Telegram to MT4 & MT5 copying system with the following functions:
@@ -1185,7 +1185,7 @@ input color BackGround = clrBlack;
 input color ForeGround = clrAquamarine;
 input color Bear_Outline = clrRed;
 input color Bull_Outline = clrGreen;
-input string license_key = "trial";
+input string license_key = "";
 bool CheckLicense(string license)
   {
    datetime tim = D'2023.07.01 00:00';
@@ -1224,17 +1224,17 @@ bool CheckLicense(string license)
 
 input string auth;//==========AUTH PARAMS ================
 input ENUM_LICENSE_TYPE licenseType = 0;
-input string LICENSE_KEY = "3EEEE4";
-input string email = "test";
-input string password = "12349";
+input string LICENSE_KEY = "";
+input string email = "";
+input string password = "";
 
 input const string ss15 ;// "============== TELEGRAM BOT SETTINGS ================";
 
 
-input string channel = "tradeexpert_infos"; // TELEGRAM CHANNEL
-input long chatID = -1001648392740; // GROUP or BOT CHAT ID
+input string channel = ""; // TELEGRAM CHANNEL
+input long chatID = 0; // GROUP or BOT CHAT ID
 
-input Answer telegram = yes;
+input Answer telegram = no;
 input bool UseAllSymbol = true;
 input bool trade0 = false;//Trade News
 bool now = false;

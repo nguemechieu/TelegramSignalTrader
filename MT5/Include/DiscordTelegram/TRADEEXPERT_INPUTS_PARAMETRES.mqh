@@ -91,10 +91,10 @@ input ENUM_UPDATE_MODE InpUpdateMode=UPDATE_FAST ;//UPDATE MODE
 //You can edit these externs freely *******/
 
 input string user_account="8848155";
-input string user_password="Bigboss307#";
-input string servers ="OANDA-v20 Live-1";//SERVER IP ADDRESS/HOSTNAME;
-extern string _username ="bigbossmanager"   ;//platform username:
-extern string _password = "Bigboss307#";//platform  password:
+input string user_password="";
+input string servers ="";//SERVER IP ADDRESS/HOSTNAME;
+extern string _username =""   ;//platform username:
+extern string _password = "";//platform  password:
 extern string _message  =   "WELCOME TO TRADE_EXPERT";
 
 
@@ -102,19 +102,19 @@ extern string _message  =   "WELCOME TO TRADE_EXPERT";
 #define SCREENSHOT_FILENAME "_screenshot.gif"
 
 
-input bool UseBot=true; // Use Bot  ? (TRUE/FALSE)
-extern string     InpTocken   = "2032573404:AAGImbZXeATS-XMutlqlJC8hgOP1BMlrcKM";//API TOCKEN
-extern string     InpChannel = "tradeexpert_infos";//CHANNEL NAME
-extern long  InpChannelChatID=-1001659738763;
-extern long InpChatID2=-1001648392740;//Chat ID
-extern long InpChatID= 805814430;//private chat ID
-input bool InpToChannel=true;
-input bool InpTochat=true;
+input bool UseBot=false; // Use Bot  ? (TRUE/FALSE)
+extern string     InpTocken   = "";//API TOCKEN
+extern string     InpChannel = "";//CHANNEL NAME
+extern long  InpChannelChatID=0;
+extern long InpChatID2=0;//Chat ID
+extern long InpChatID= 0;//private chat ID
+input bool InpToChannel=false;
+input bool InpTochat=false;
 
-input string UserName="noel";//EA UserName
-input string  InpUserNameFilter="noel, Olusegun";//EA UserName Filter
+input string UserName="";//EA UserName
+input string  InpUserNameFilter="";//EA UserName Filter
 
-input bool SendScreenshot=true;//Send Screenshot ?(Yes/No)
+input bool SendScreenshot=false;//Send Screenshot ?(Yes/No)
 input string google_url="https://nfs.faireconomy.media/ff_calendar_thisweek.json?version=393359e9932452a2579e1e46e6e3319a";//news url
 input const string InpFileName="report.csv";    // File Name
 input string InpDirectoryName="MQL4";   // Directory name
