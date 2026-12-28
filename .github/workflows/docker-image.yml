@@ -1,18 +1,23 @@
-name: Docker Image CI
+name: TST source safety
 
 on:
   push:
-    branches: [ "master" ]
+    branches: [master, dev]
   pull_request:
-    branches: [ "master" ]
+    branches: [master, dev]
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
-
-  build:
-
+  source-safety:
     runs-on: ubuntu-latest
-
     steps:
-    - uses: actions/checkout@v3
-    - name: Build the Docker image
-      run: docker build . --file Dockerfile --tag my-image-name:$(date +%s)
+      - uses: actions/checkout@v4
+      - name: Check reviewed source and release hygiene
+        run: python3 scripts/check_source.py
+      - name: Test the source validation gate
+        run: python3 -m unittest discover -s tests -v
+      - name: Validate retired installer script syntax
+        run: bash -n TelegramSignalTrader.sh
